@@ -2,6 +2,7 @@ Welcome to the udabot wiki!
 
 **Running Frontend Locally**
 
+Steps:
 1. cd Frontend/BotFramework-WebChat
 2. npm install
 3. npm run build (also build on every change you make to any file in this folder)
