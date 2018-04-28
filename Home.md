@@ -8,4 +8,4 @@ Welcome to the udabot wiki!
 4. cd ..
 5.  cd udabot
 6. npm install
-7  npm start
+7.  npm start
